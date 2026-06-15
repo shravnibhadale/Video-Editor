@@ -238,6 +238,7 @@
   .skill-bar-label { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--dark-2); margin-bottom: 0.35rem; font-weight: 500; }
   .skill-bar-track { height: 6px; background: var(--gray-200); border-radius: 99px; overflow: hidden; }
   .skill-bar-fill { height: 100%; background: linear-gradient(90deg, var(--sage), var(--sage-light)); border-radius: 99px; width: 0; transition: width 1.2s cubic-bezier(0.4,0,0.2,1); }
+
   /* CLOUD SKILLS */
   #cloud { background: var(--white); }
   .cloud-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1rem; }
@@ -301,6 +302,90 @@
   .project-btn.primary { background: var(--sage); border-color: var(--sage); color: white; }
   .project-btn:hover { transform: translateY(-1px); }
   .project-btn.primary:hover { background: var(--sage-dark); }
+
+  <div class="learning-card">
+    <style>
+        .learning-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .learning-card h3 {
+            color: var(--sage-green);
+            margin-bottom: 0.75rem;
+            font-size: 1.2rem;
+        }
+
+        .learning-card p {
+            color: var(--gray-600);
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .learning-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .learning-tags span {
+            background: rgba(156, 175, 136, 0.15);
+            color: var(--sage-green);
+            padding: 0.35rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .drive-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: var(--sage-green);
+            color: white;
+            padding: 0.8rem 1.4rem;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .drive-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(156, 175, 136, 0.35);
+        }
+
+        .learning-card:hover .learning-icon {
+            transform: scale(1.1);
+            transition: 0.3s ease;
+        }
+    </style>
+
+    <div class="learning-icon">☁️</div>
+
+    <h3>Cloud & DevOps Repository</h3>
+
+    <p>
+        A centralized repository containing AWS hands-on labs, cloud networking
+        practicals, DevOps exercises, certifications, project documentation,
+        hackathon submissions, technical notes, and learning resources from my
+        Cloud Application Development journey.
+    </p>
+
+    <div class="learning-tags">
+        <span>AWS Labs</span>
+        <span>Certificates</span>
+        <span>Projects</span>
+        <span>Documentation</span>
+        <span>Hackathons</span>
+    </div>
+
+    <a href="https://drive.google.com/drive/folders/1wuIFhNrlhi_XvKcLnBz-7NROtP70ZnjJ"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="drive-btn">
+       📂 View Repository
+    </a>
+</div>
   /* LEARNING NOW */
   #learning { background: var(--white); }
   .learning-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.25rem; }
